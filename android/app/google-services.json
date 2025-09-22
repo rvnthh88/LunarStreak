@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "712893356510",
+    "project_id": "lunarstreak-189ec",
+    "storage_bucket": "lunarstreak-189ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712893356510:android:26b34766f9cdd497efa54f",
+        "android_client_info": {
+          "package_name": "com.example.lunarstreak_final"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBu6HMCdu-U9Y0sDvtLKlRuhZdHCasOsj0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
